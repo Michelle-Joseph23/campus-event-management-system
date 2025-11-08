@@ -7,6 +7,9 @@ dist/
 build/
 .stryker-tmp/
 
+# But keep root index.html
+!index.html
+
 # Testing
 coverage/
 *.log
@@ -33,7 +36,9 @@ Thumbs.db
 
 # Reports
 reports/
-*.html
+reports/**/*.html
+# But keep root index.html
+!index.html
 
 # Cache
 .cache/
